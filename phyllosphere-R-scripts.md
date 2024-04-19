@@ -1,4 +1,4 @@
-`##################
+##################
 #Alpha diversity
 ##############################################################
 # title: "Alpha diversity in R - qiime2 output"
@@ -1517,4 +1517,3 @@ run_deseq2 <- function(my_factor, x, y){
 run_deseq2("Harvest", "1", "2")
 run_deseq2("Harvest", "1", "3")
 run_deseq2("Harvest", "2", "3")
-`
